@@ -6,6 +6,12 @@
 
 # Server Api
 ## GET /api/cards/todo
+- response body
+```
+{
+  name: 'test
+}
+```
 ## GET /api/cards/doing
 ## GET /api/cards/done
 ## GET /api/histories
