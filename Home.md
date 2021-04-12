@@ -1,1 +1,1 @@
-[[Convention rule]]
+[[개발일지]]
