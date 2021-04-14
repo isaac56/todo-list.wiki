@@ -1,4 +1,4 @@
-https://documenter.getpostman.com/view/14857650/TzJoF1wD
+https://documenter.getpostman.com/view/14857650/TzJpiKoE
 
 # Server Api
 ## POST /api/cards/{열 이름}
